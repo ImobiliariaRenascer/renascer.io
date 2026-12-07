@@ -33,11 +33,10 @@ header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid 
 .nav{display:flex;align-items:center;justify-content:space-between;height:96px;gap:20px}
 .brand{display:flex;align-items:center;gap:36px}
 .logo-slot{height:78px;display:flex;align-items:center;flex-shrink:0}
-.logo-slot span{font-family:"JetBrains Mono",monospace;font-size:.62rem;letter-spacing:.14em;color:#B79A9D}
-.logo-slot img{height:100%;width:auto;display:block}.logo-slot span{font-family:"JetBrains Mono",monospace;font-size:.62rem;letter-spacing:.14em;color:#B79A9D}
-.logo-slot img{width:100%;height:100%;display:block;border-radius:50%}
+.logo-slot img{height:100%;width:auto;display:block}
 .menu{display:flex;gap:34px;font-weight:600;color:var(--muted)}
 .menu a:hover{color:var(--red)}
+
 
 /* ===== Parte 1 · Início (vermelho) ===== */
 .hero{background:var(--bg);color:#fff;position:relative;overflow:hidden;padding-bottom:110px;
