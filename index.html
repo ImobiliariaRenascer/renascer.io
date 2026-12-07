@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Renascer Negócios Imobiliários</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ TOPO ============ -->
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <a href="#inicio" class="logo-slot" aria-label="Renascer Negócios Imobiliários">
+        <img src="img/logo.png" alt="Renascer Negócios Imobiliários">
+      </a>
+      <nav class="menu" id="menu">
+        <a href="#inicio">Sobre nós</a>
+        <a href="#imoveis">Imóveis</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+    <a class="btn wa-link" data-msg="Olá! Gostaria de agendar uma visita." href="#">Agendar visita</a>
+  </div>
+</header>
+
+<!-- ============ PARTE 1 · INÍCIO + AS ESCOLHAS DA RENASCER (bloco vermelho) ============ -->
+<section class="hero" id="inicio">
+  <div class="container">
+    <div class="hero-text">
+      <div class="badge"><span>CRECI 11184-PJ</span> Imobiliária credenciada</div>
+      <h1>Um endereço.<br><span class="grad">Uma nova história.</span></h1>
+      <p>Venda, locação e legalização de imóveis com segurança em cada etapa.</p>
+      <div class="actions">
+        <a class="btn wa-link" data-msg="Olá! Gostaria de agendar uma visita." href="#">Agendar visita</a>
+        <a href="#imoveis" class="btn ghost">Ver imóveis &rarr;</a>
+      </div>
+      <div class="address">Estamos localizados na Rua Paranavaí, 941 – Comasa</div>
+    </div>
+
+    <!-- PARTE 2 · Imóveis (continuação do bloco vermelho) -->
+    <div class="picks" id="imoveis">
+      <div class="head">
+        <div>
+          <span class="tag">// Imóveis</span>
+          <h2>As escolhas da <span class="grad">Renascer</span></h2>
+        </div>
+        <a class="link wa-link" data-msg="Olá! Gostaria de ver mais imóveis da Renascer." href="#">Ver mais no WhatsApp &rarr;</a>
+      </div>
+      <div class="carousel">
+        <button class="nav-btn prev" aria-label="Anterior">&larr;</button>
+        <div class="props" id="props"></div>
+        <button class="nav-btn next" aria-label="Próximo">&rarr;</button>
+      </div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARTE 3 · CONTATO ============ -->
+<section class="light" id="contato">
+  <div class="container contact">
+    <div>
+      <span class="tag">// Contato</span>
+      <h2>Vamos encontrar <span class="red">o seu imóvel?</span></h2>
+      <p class="lead">Conte o que você procura. Sua mensagem é enviada para o WhatsApp e o e-mail da Renascer.</p>
+      <div class="hours">
+        <span><b>WhatsApp</b> (47) 9113-9898</span>
+        <span><b>Atendimento</b> Segunda a sexta · 8h30–12h e 13h30–17h30</span>
+      </div>
+
+      <div class="docs">
+        <h3>Documentos para comprar um imóvel</h3>
+        <div class="docs-grid">
+          <div>
+            <b>Do comprador</b>
+            <ul>
+              <li>RG e CPF (ou CNH)</li>
+              <li>Certidão de nascimento ou casamento</li>
+              <li>Comprovante de residência</li>
+              <li>Comprovante de renda e IR (se for financiar)</li>
+            </ul>
+          </div>
+          <div>
+            <b>Do imóvel</b>
+            <ul>
+              <li>Matrícula atualizada</li>
+              <li>Certidão de ônus reais</li>
+              <li>IPTU quitado</li>
+              <li>Certidões do vendedor</li>
+            </ul>
+          </div>
+        </div>
+        <small>Lista orientativa. A Renascer confirma os documentos de cada caso.</small>
+      </div>
+    </div>
+
+    <form id="form">
+      <div class="f full"><label>Quero</label>
+        <div class="opts">
+          <label><input type="radio" name="fin" value="comprar" checked>Comprar</label>
+          <label><input type="radio" name="fin" value="alugar">Alugar</label>
+          <label><input type="radio" name="fin" value="vender ou anunciar">Vender / anunciar</label>
+          <label><input type="radio" name="fin" value="regularizar">Regularizar</label>
+        </div>
+      </div>
+      <div class="f"><label for="tipo">Tipo</label>
+        <select id="tipo"><option>Casa</option><option>Apartamento</option><option>Terreno</option><option>Comercial</option></select>
+      </div>
+      <div class="f"><label for="quartos">Quartos</label>
+        <select id="quartos"><option>Indiferente</option><option>1</option><option>2</option><option>3</option><option>4 ou mais</option></select>
+      </div>
+      <div class="f full"><label for="bairro">Bairro ou região</label><input id="bairro" type="text" placeholder="Ex.: Comasa"></div>
+      <div class="f full"><label for="nome">Seu nome</label><input id="nome" type="text" required></div>
+      <div class="f full"><label for="obs">Observações</label><textarea id="obs" placeholder="Ex.: com quintal, perto de escola..."></textarea></div>
+      <button class="btn full" type="submit">Enviar mensagem</button>
+      <p class="status" id="status"></p>
+      <a class="fallback" id="fallback" target="_blank" rel="noopener">Se o WhatsApp não abrir, clique aqui.</a>
+    </form>
+  </div>
+</section>
+
+<!-- ============ RODAPÉ ============ -->
+<footer>
+  <div class="container foot">
+    <div>
+      <h5>Fale com a gente</h5>
+      <a class="wa-link contact-line" data-msg="Olá! Vim pelo site da Renascer." href="#">WhatsApp · (47) 9113-9898</a>
+      <a class="contact-line" href="https://www.instagram.com/renascer_negocios_imobiliarios/" target="_blank" rel="noopener">Instagram · @renascer_negocios_imobiliarios</a>
+      <a class="contact-line" href="mailto:renascernegociosimob@gmail.com">E-mail · renascernegociosimob@gmail.com</a>
+    </div>
+    <div>
+      <h5>Endereço</h5>
+      <span class="contact-line">Estamos localizados na Rua Paranavaí, 941 – Comasa</span>
+      <span class="contact-line">Joinville/SC · CEP 89228-140</span>
+      <span class="contact-line">Segunda a Sexta · 8h30 – 12h e 13h30 – 17h30</span>
+    </div>
+  </div>
+  <div class="container copy">Desde 2022 Renascer Negócios Imobiliários · CRECI 11184-PJ</div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
